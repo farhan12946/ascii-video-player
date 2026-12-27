@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+!demo.mp4
