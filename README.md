@@ -124,7 +124,12 @@ ascii-video-player/
 
 ## 🧪 Testing status
 
-Tested on Linux with a short generated clip. Windows and macOS are also supported.
+Tested on Linux with a short generated clip. Windows and macOS are not yet verified. Player audio has not been checked by ear.
+
+## 🙏 Credit
+
+Inspired by an Instagram reel: https://www.instagram.com/reel/DhK-ZJly95o/
+
 
 ## 📄 License
 
